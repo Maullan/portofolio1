@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portofolio Saya</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  
+    <div class="layer-bluer"> </div>
+
+  <!-- Skip Link -->
+  <a href="#main" class="skip-link">Lewati ke Konten</a>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container">
+      <a href="#" class="brand">Mauland</a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+      <label for="nav-toggle" class="nav-toggle-btn">
+        <span></span><span></span><span></span>
+      </label>
+
+      <nav class="site-nav">
+        <ul>
+          <li><a href="#tentang">Tentang</a></li>
+          <li><a href="#proyek">Proyek</a></li>
+          <li><a href="#kontak">Kontak</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <main id="main">
+    <section class="hero section">
+      <div class="container grid-2">
+        <div class="hero-text">
+          <h1>Halo, saya <span class="accent">Maulana Hafid</span></h1>
+          <p class="lead">Seorang network Engginering yang suka hal hal berbau mikrotik.</p>
+          <div class="cta">
+            <a href="#proyek" class="btn">Lihat Proyek</a>
+            <a href="#kontak" class="btn btn-ghost">Hubungi Saya</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img src="/assets/blank.png" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Tentang -->
+    <section id="tentang" class="section">
+      <div class="container grid-2">
+        <div>
+          <h2>Tentang Saya</h2>
+          <p>Saya memiliki pengalaman dalam membangun website responsif menggunakan teknologi modern seperti <strong>HTML, CSS, JavaScript</strong>, dan framework populer. Saya suka memecahkan masalah dan belajar hal baru.</p>
+        </div>
+        <div class="cards">
+          <div class="card">
+            <h3>Keterampilan</h3>
+            <ul class="list-inline">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+              <li>Mikrotik</li>
+              <li>Cisco</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Pengalaman</h3>
+            <p class="small muted">pengalaman magang di 
+                <strong>PT. Lintas Data Prima</strong> serta pengalaman freelance di 
+                <strong>Chiaro Networking</strong>. Selama perjalanan ini, saya terbiasa menangani 
+                instalasi, konfigurasi, hingga maintenance jaringan. Pengalaman tersebut memberikan 
+                pemahaman yang kuat tentang bagaimana menjaga sistem tetap stabil, aman, dan siap 
+                mendukung kebutuhan pengguna. <br /></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Proyek -->
+    <section id="proyek" class="section">
+      <div class="container">
+        <h2>Proyek Terbaru</h2>
+        <div class="projects">
+          <div class="project">
+            <h3>Maintenance Wifi secara wireless</h3>
+            <img class="wireless" src="/assets//icon/WhatsApp Image 2025-08-24 at 09.31.22_6354cf33.jpg" alt="">
+            <p>maintenance settingan frekuensi di mikrotik routerboard untuk alat Antena LHG agar mendapatkan jaringan yang stabil.</p>
+            <ul class="tags">
+              <li>WEBFIG</li>
+               <li>Mikrotik Routerboard</li>
+            </ul>
+            <a href="#" class="link">Lihat Detail →</a>
+          </div>
+          <div class="project">
+            <h3>Instalasi wifi via HTB</h3>
+            <img class="htb" src="/assets/icon/WhatsApp Image 2025-08-24 at 09.01.15_9f77e866.jpg" alt="">
+            <p>konfigurasi pembagian bandwidth dari server ke client. Tujuannya adalah agar setiap user mendapatkan alokasi internet yang adil dan stabil, lebih karna gak ada jalur yang tepat untuk pemasangan tiang maka nya pake HTB.</p>
+            <ul class="tags">
+              <li>Mikrotik Routerboard</li>
+            </ul>
+            <a href="#" class="link">Lihat Detail →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+        <section id="skill" class="skill">
+      <div class="container">
+        <div class="content">
+          <h1 data-aos="zoom-in-down" data-aos-delay="300" class="title" >
+            Skill
+          </h1>
+
+          <div class="skills" data-aos-delay="500" >
+            <div data-aos="zoom-in-down" class="skill-box">
+              <img src="assets/icon/html5.svg" alt="html" />
+            </div>
+            <div data-aos="zoom-in-down" class="skill-box">
+              <img src="assets/icon/css3.svg" alt="css" />
+            </div>
+            <div data-aos="zoom-in-down" class="skill-box">
+              <img src="assets/icon/javascript.svg" alt="javascript" />
+            </div>
+            <div data-aos="zoom-in-down" class="skill-box">
+              <img src="/assets/icon/canva-icon-logo-symbol-free-png.webp" alt="canva" />
+            </div>
+            <div data-aos="zoom-in-down" class="skill-box">
+              <img src="/assets/icon/512.png" alt="mikrotik" />
+            </div>
+            <div data-aos="zoom-in-down" class="skill-box">
+              <img src="assets/icon/cisco.png" alt="cisco" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kontak -->
+    <section id="kontak" class="section">
+      <div class="container">
+        <h2>Hubungi Saya</h2>
+        <form class="contact">
+          <label>
+            Nama
+            <input type="text" name="nama" required />
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" required />
+          </label>
+          <label>
+            Pesan
+            <textarea name="pesan" rows="5" required></textarea>
+          </label>
+          <button type="submit" class="btn">Kirim</button>
+        </form>
+      </div>
+    </section>
+  </main>
+  <spline-viewer class="robot" url="https://prod.spline.design/AciXdMj2gBJcHRD8/scene.splinecode"></spline-viewer>
+
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="social-media-container">
+            <div class="social-media">
+                <a href="https://www.instagram.com/mauuland._?igsh=MWUwOGRvYXdmcmVlcw==">
+                <img src="/assets/icon/github.svg"  alt="github" style="width: 50px; height: 44px;" />
+                </a>
+            </div>
+
+            <div class="social-media">
+                <a href="https://www.tiktok.com/@shirooo.y3?_t=ZS-8z8MwmqS20j&_r=1">
+                <img src="/assets/icon/tiktok-5962994_1280.png"  alt="tiktok" style="width: 66px; height: 47px;" />
+                </a>
+            </div>
+
+          <div class="social-media">
+                <a href="https://www.instagram.com/mauuland._?igsh=MWUwOGRvYXdmcmVlcw==">
+                <img src="/assets/icon/instagram-logo-instagram-icon-transparent-free.png"  alt="Instagram" style="width: 64px; height: 48px; " />
+                </a>
+            </div>
+
+            <div class="social-media">
+                <a href="https://www.linkedin.com/in/maulana-hafid-dwi-sejati-759064378">
+                <img src="/assets/icon/LinkedIn-Emblema.png"  alt="Linkedlin" style="width: 60px; height: 44px;" />
+                </a>
+            </div>
+          </div>
+        </div>
+  </footer>
+  <script type="module" src="https://unpkg.com/@splinetool/viewer@1.10.51/build/spline-viewer.js"></script>
+</body>
+</html>
